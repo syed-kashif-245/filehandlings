@@ -1,0 +1,3 @@
+name:"syed kashif"
+marks:46
+age:15
